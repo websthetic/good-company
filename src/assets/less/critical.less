@@ -1,0 +1,187 @@
+/* STYLES FOR ABOVE THE FOLD */
+
+/* STYLES FOR ABOVE THE FOLD */
+
+/*-- -------------------------- -->
+<---            Hero            -->
+<--- -------------------------- -*/
+
+/* Mobile - 360px */
+@media only screen and (min-width: 0rem) {
+  #hero-855 {
+    /* Accounting for fixed navigation */
+    padding: clamp(7.25rem, 16.82vw, 10.25rem) 1rem
+      clamp(3.75rem, 7.82vw, 6.25rem);
+    background-color: #fff;
+    overflow: hidden;
+    position: relative;
+    z-index: 1;
+  }
+
+  #hero-855 .cs-container {
+    width: 100%;
+    max-width: 80rem;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 3rem;
+  }
+
+  #hero-855 .cs-content {
+    max-width: 39.375rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+
+  #hero-855 .cs-title {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 700;
+    line-height: 1.2em;
+    text-align: center;
+    max-width: 100%;
+    margin: 0 0 1rem 0;
+    color: var(--headerColor);
+    position: relative;
+  }
+
+  #hero-855 .cs-text {
+    font-size: clamp(1rem, 1.5vw, 1.125rem);
+    line-height: 1.6em;
+    text-align: center;
+    width: 100%;
+    max-width: 33.1875rem;
+    margin: 0 0 clamp(1.75rem, 3.92vw, 2.5rem) 0;
+    color: var(--bodyTextColor);
+  }
+
+  #hero-855 .cs-button-solid {
+    font-size: 1rem;
+    line-height: clamp(2.875rem, 5.5vw, 3.5rem);
+    text-decoration: none;
+    font-weight: 700;
+    text-align: center;
+    margin: 0;
+    color: #fff;
+    min-width: 9.375rem;
+    padding: 0 1.5rem;
+    background-color: #d32f2f;
+    border-radius: 0;
+    display: inline-block;
+    position: relative;
+    z-index: 1;
+    box-sizing: border-box;
+    transition: background-color 0.3s;
+  }
+
+  #hero-855 .cs-button-solid:hover {
+    background-color: #b71c1c;
+  }
+
+  #hero-855 .cs-picture {
+    width: 100%;
+    height: clamp(20rem, 50vw, 35rem);
+    overflow: hidden;
+    display: block;
+    position: relative;
+    border-radius: 0;
+  }
+
+  #hero-855 .cs-picture img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  #hero-855 .cs-wave {
+    display: none;
+  }
+}
+
+/* Tablet - 768px */
+@media only screen and (min-width: 48rem) {
+  #hero-855 .cs-container {
+    gap: 4rem;
+  }
+
+  #hero-855 .cs-picture {
+    height: clamp(25rem, 40vw, 40rem);
+  }
+}
+
+/* Small Desktop - 1024px */
+@media only screen and (min-width: 64rem) {
+  #hero-855 {
+    padding: clamp(8rem, 12vw, 10rem) 2rem clamp(4rem, 8vw, 6rem);
+  }
+
+  #hero-855 .cs-container {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 4rem;
+  }
+
+  #hero-855 .cs-content {
+    width: 45%;
+    max-width: none;
+    flex: none;
+    align-items: flex-start;
+  }
+
+  #hero-855 .cs-title {
+    text-align: left;
+    font-size: clamp(2.5rem, 4vw, 3.5rem);
+    max-width: 15ch;
+  }
+
+  #hero-855 .cs-text {
+    text-align: left;
+    max-width: 100%;
+  }
+
+  #hero-855 .cs-picture {
+    width: 50%;
+    height: clamp(30rem, 40vw, 43.8125rem);
+    flex: none;
+  }
+}
+
+/* Large Desktop - 1300px */
+@media only screen and (min-width: 81.25rem) {
+  #hero-855 .cs-container {
+    max-width: 90rem;
+    gap: 5rem;
+  }
+
+  #hero-855 .cs-content {
+    width: 40%;
+  }
+
+  #hero-855 .cs-title {
+    font-size: 3.5rem;
+  }
+
+  #hero-855 .cs-text {
+    font-size: 1.125rem;
+  }
+
+  #hero-855 .cs-picture {
+    width: 55%;
+    height: 43.8125rem;
+  }
+}
+
+/* Extra Large Desktop - 1920px */
+@media only screen and (min-width: 120rem) {
+  #hero-855 .cs-container {
+    max-width: 100rem;
+  }
+}
