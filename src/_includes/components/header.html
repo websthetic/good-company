@@ -4,7 +4,7 @@
 
 <header id="cs-navigation">
   <!--Nav Logo-->
-  <a href="" class="cs-logo cs-desktop" aria-label="back to home">
+  <a href="/" class="cs-logo cs-desktop" aria-label="back to home">
     <div class="cs-logo-wrapper">
       <!--Default Logo-->
       <img
@@ -83,7 +83,7 @@
       </ul>
     </div>
     <div class="cs-bottom-bar">
-      <a href="" class="cs-logo cs-mobile" aria-label="back to home">
+      <a href="/" class="cs-logo cs-mobile" aria-label="back to home">
         <div class="cs-logo-wrapper">
           <!--Default Logo-->
           <img
@@ -111,13 +111,28 @@
         <div class="cs-ul-wrapper">
           <ul id="cs-expanded" class="cs-ul" aria-expanded="false">
             <li class="cs-li">
-              <a href="" class="cs-li-link cs-active"> Home </a>
+              <a
+                href="/"
+                class="cs-li-link {% if page.url == '/' %} cs-active {% endif %}"
+              >
+                Home
+              </a>
             </li>
             <li class="cs-li">
-              <a href="" class="cs-li-link"> School Basketball Clinics </a>
+              <a
+                href="/school-basketball-clinics/"
+                class="cs-li-link {% if page.url == '/school-basketball-clinics/' %} cs-active {% endif %}"
+              >
+                School Basketball Clinics
+              </a>
             </li>
             <li class="cs-li">
-              <a href="" class="cs-li-link"> Sponsorship Opportunities </a>
+              <a
+                href="/sponsorship-opportunities/"
+                class="cs-li-link {% if page.url == '/sponsorship-opportunities/' %} cs-active {% endif %}"
+              >
+                Sponsorship Opportunities
+              </a>
             </li>
           </ul>
         </div>
@@ -128,7 +143,7 @@
             class="cs-icon"
             loading="lazy"
             decoding="async"
-            src="https://csimg.nyc3.cdn.digitaloceanspaces.com/Images/Icons/red-phone1.svg"
+            src="https://websthetic.tor1.cdn.digitaloceanspaces.com/44hoops/mail.svg"
             alt="icon"
             width="24"
             height="24"
@@ -140,7 +155,7 @@
         </div>
       </a>
       <a href="" class="cs-button-border">
-        Get In Touch
+        Donate
         <img
           class="cs-icon"
           loading="lazy"
@@ -160,7 +175,7 @@
           class="cs-button-icon"
           loading="lazy"
           decoding="async"
-          src="https://csimg.nyc3.cdn.digitaloceanspaces.com/Images/Icons/red-phone1.svg"
+          src="https://websthetic.tor1.cdn.digitaloceanspaces.com/44hoops/mail.svg"
           alt="icon"
           width="24"
           height="24"

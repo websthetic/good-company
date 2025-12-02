@@ -5,11 +5,11 @@
 /* CodeStitch Root and Helpers */
 @media only screen and (min-width: 0rem) {
   :root {
-    --primary: #d32f2f;
-    --primaryLight: #5e7ff5;
-    --secondary: #d4af37;
-    --secondaryLight: #f3d774;
-    --headerColor: #0f172a;
+    --primary: #ce2026;
+    --primaryLight: #ce2026;
+    --secondary: #ce2026;
+    --secondaryLight: #ce2026;
+    --headerColor: #111111;
     --bodyTextColor: #4b5563;
     --bodyTextColorWhite: #f9fafb;
     /* 13px - 16px */
@@ -34,7 +34,6 @@
   .cs-title {
     position: relative;
     margin: 0 0 1rem 0;
-    max-width: 43.75rem;
     font-size: var(--headerFontSize);
     line-height: 1.2em;
     font-weight: 700;
@@ -60,10 +59,10 @@
     text-decoration: none;
     text-transform: uppercase;
     font-size: 1rem;
-    font-family: "Roboto", sans-serif;
+    font-family: "Plus Jakarta Sans", sans-serif;
     line-height: 3.125em;
     font-weight: bold;
-    border-radius: 32px;
+    border-radius: 0;
     color: #ffffff;
     transition: color 0.3s;
     transition-delay: 0.1s;
@@ -108,7 +107,7 @@
     margin: 0;
     overflow-x: hidden;
     padding: 0;
-    font-family: "Roboto", sans-serif;
+    font-family: "Plus Jakarta Sans", sans-serif;
     font-size: 100%;
     color: var(--bodyTextColor);
   }
@@ -161,19 +160,19 @@
   /* P-regular - latin */
   @font-face {
     font-style: normal;
-    font-family: "Roboto";
+    font-family: "Plus Jakarta Sans";
     font-weight: 400;
     font-display: swap;
-    src: local(""), url("/assets/fonts/Roboto-Regular.woff2") format("woff2"), /* Chrome 26+, Opera 23+, Firefox 39+ */ url("/assets/fonts/Roboto-Regular.woff") format("woff");
+    src: local(""), url("/assets/fonts/plusjakartasans-regular.woff2") format("woff2"), /* Chrome 26+, Opera 23+, Firefox 39+ */ url("/assets/fonts/plusjakartasans-regular.woff") format("woff");
     /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */
   }
-  /* Roboto-700 - Bold */
+  /* Plus-Jakarta-Sans-700 - Bold */
   @font-face {
     font-style: normal;
-    font-family: "Roboto";
+    font-family: "Plus Jakarta Sans";
     font-weight: 700;
     font-display: swap;
-    src: local(""), url("/assets/fonts/Roboto-Bold") format("woff2"), /* Chrome 26+, Opera 23+, Firefox 39+ */ url("/assets/fonts/Roboto-Bold.woff") format("woff");
+    src: local(""), url("/assets/fonts/plusjakartasans-bold") format("woff2"), /* Chrome 26+, Opera 23+, Firefox 39+ */ url("/assets/fonts/plusjakartasans-bold.woff") format("woff");
     /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */
   }
 }
@@ -289,7 +288,6 @@
     margin: 0 auto;
     margin-top: 4.375rem;
     margin-bottom: 1.875rem;
-    max-width: 31.25rem;
     width: 96%;
     font-size: 2.13333333rem;
     color: #fff;
@@ -335,169 +333,6 @@
     padding-top: 11.25rem;
     font-size: inherit;
     padding-block-end: 6.25rem;
-  }
-}
-/*-- -------------------------- -->
-<---            CTA             -->
-<--- -------------------------- -*/
-/* Mobile - 360px */
-@media only screen and (min-width: 0rem) {
-  #cta-1072 {
-    padding: var(--sectionPadding);
-    background-color: var(--primary);
-    position: relative;
-    z-index: 1;
-  }
-  #cta-1072 .cs-container {
-    width: 100%;
-    max-width: 80rem;
-    margin: auto;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    /* 48px - 64px */
-    gap: clamp(3rem, 6vw, 4rem);
-  }
-  #cta-1072 .cs-content {
-    /* set text align to left if content needs to be left aligned */
-    text-align: center;
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-    /* centers content horizontally, set to flex-start to left align */
-    align-items: center;
-    /* 48px - 64px */
-    gap: clamp(3rem, 6vw, 4rem);
-  }
-  #cta-1072 .cs-flex {
-    max-width: 39.375rem;
-  }
-  #cta-1072 .cs-title {
-    margin: 0;
-    color: var(--bodyTextColorWhite);
-  }
-  #cta-1072 .cs-button-box {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 1rem;
-  }
-  #cta-1072 .cs-button-solid {
-    font-size: 1rem;
-    /* 46px - 56px */
-    line-height: clamp(2.875rem, 5.5vw, 3.5rem);
-    text-decoration: none;
-    font-weight: 700;
-    text-align: center;
-    margin: 0;
-    color: #fff;
-    min-width: 9.375rem;
-    padding: 0 1.5rem;
-    background-color: var(--primary);
-    display: inline-block;
-    position: relative;
-    z-index: 1;
-    /* prevents padding from adding to the width */
-    box-sizing: border-box;
-  }
-  #cta-1072 .cs-button-solid:before {
-    content: "";
-    position: absolute;
-    height: 100%;
-    width: 0%;
-    background: #000;
-    opacity: 1;
-    top: 0;
-    left: 0;
-    z-index: -1;
-    transition: width 0.3s;
-  }
-  #cta-1072 .cs-button-solid:hover:before {
-    width: 100%;
-  }
-  #cta-1072 .cs-button-transparent {
-    font-size: 1rem;
-    /* 46px - 56px */
-    line-height: clamp(2.875rem, 5.5vw, 3.5rem);
-    text-decoration: none;
-    font-weight: 700;
-    text-align: center;
-    margin: 0;
-    color: #fff;
-    min-width: 9.375rem;
-    padding: 0 1.5rem;
-    background-color: transparent;
-    display: inline-block;
-    position: relative;
-    z-index: 1;
-    /* prevents padding from adding to the width */
-    box-sizing: border-box;
-    transition: color 0.3s;
-  }
-  #cta-1072 .cs-button-transparent:before {
-    content: "";
-    position: absolute;
-    height: 100%;
-    width: 0%;
-    background: #fff;
-    opacity: 1;
-    top: 0;
-    left: 0;
-    z-index: -1;
-    transition: width 0.3s;
-  }
-  #cta-1072 .cs-button-transparent:after {
-    /* border */
-    content: "";
-    position: absolute;
-    height: 100%;
-    width: 100%;
-    background-color: transparent;
-    /* prevents padding from adding to the width */
-    box-sizing: border-box;
-    border: 1px solid #fff;
-    top: 0;
-    left: 0;
-    z-index: -1;
-    transition: width 0.3s;
-    pointer-events: none;
-  }
-  #cta-1072 .cs-button-transparent:hover {
-    color: var(--primary);
-  }
-  #cta-1072 .cs-button-transparent:hover:before {
-    width: 100%;
-  }
-  #cta-1072 .cs-background {
-    width: 100%;
-    height: 100%;
-    display: block;
-    position: absolute;
-    top: 0;
-    left: 0;
-    z-index: -1;
-  }
-  #cta-1072 .cs-background:before {
-    /* background color overlay */
-    content: "";
-    position: absolute;
-    display: block;
-    height: 100%;
-    width: 100%;
-    background: linear-gradient(0deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0.7) 100%);
-    opacity: 0.88;
-    top: 0;
-    left: 0;
-    z-index: 1;
-  }
-  #cta-1072 .cs-background img {
-    position: absolute;
-    top: 0;
-    left: 0;
-    height: 100%;
-    width: 100%;
-    /* Makes img tag act as a background image */
-    object-fit: cover;
   }
 }
 /*-- -------------------------- -->
@@ -958,8 +793,9 @@
   }
   #cs-navigation .cs-li-link {
     font-size: 1rem;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: bold;
     line-height: 1.5em;
-    text-transform: uppercase;
     text-decoration: none;
     margin: 0;
     color: var(--headerColor);
@@ -1367,8 +1203,8 @@
     transition: height 0.3s;
   }
 }
-/* Small Desktop - 1500px */
-@media only screen and (min-width: 1500px) {
+/* Small Desktop - 1300px */
+@media only screen and (min-width: 1300px) {
   #cs-navigation .cs-nav {
     margin-right: auto;
   }
@@ -1378,16 +1214,18 @@
     text-decoration: none;
     text-transform: uppercase;
     padding: 0 1.75rem;
-    color: var(--headerColor);
-    border: 1px solid var(--headerColor);
+    background-color: #ce2026;
+    color: #fff;
     display: flex;
     justify-content: center;
     align-items: center;
     gap: 0.625rem;
     transition: color 0.3s, background-color 0.3s;
+    font-weight: 700;
   }
   #cs-navigation .cs-button-border:hover {
-    background-color: var(--headerColor);
+    border: none;
+    background-color: var(--primary);
     color: #fff;
   }
   #cs-navigation .cs-button-border:hover .cs-icon {
@@ -1402,261 +1240,195 @@
 <--- -------------------------- -*/
 /* Mobile - 360px */
 @media only screen and (min-width: 0rem) {
-  #cs-footer-711 {
+  #cs-footer-1339 {
     padding: var(--sectionPadding);
-    padding-bottom: 3.125rem;
+    /* 30px - 50px */
+    padding-bottom: clamp(1.875rem, 5vw, 3.125rem);
+    background-color: #1a1a1a;
+    position: relative;
   }
-  #cs-footer-711 .cs-container {
+  #cs-footer-1339 .cs-container {
     width: 100%;
     max-width: 80rem;
     margin: auto;
     display: flex;
-    flex-direction: column;
-    align-items: center;
-  }
-  #cs-footer-711 .cs-logo-wrapper {
-    width: 100%;
-  }
-  #cs-footer-711 .cs-logo {
-    width: 100%;
-    max-width: 13.125rem;
-    height: auto;
-    margin-right: auto;
-    display: block;
-  }
-  #cs-footer-711 .cs-logo img {
-    width: 100%;
-    height: auto;
-  }
-  #cs-footer-711 .cs-top {
-    width: 100%;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: flex-start;
-    /* 64px - 100px */
-    column-gap: clamp(4rem, 9vw, 6.25rem);
-    row-gap: 2rem;
-  }
-  #cs-footer-711 .cs-ul {
-    margin: 0;
-    padding: 0;
-    width: auto;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 0.75rem;
-    flex: none;
-  }
-  #cs-footer-711 .cs-contact-ul {
-    /* we remove the :before animated underline from the contact list and replace it with an underline.  The animated line doesn't work well on this section */
-    width: 100%;
-    max-width: 100%;
-    gap: 0.75rem;
-  }
-  #cs-footer-711 .cs-contact-ul .cs-link:hover {
-    text-decoration: underline;
-  }
-  #cs-footer-711 .cs-contact-ul .cs-link:before {
-    display: none;
-  }
-  #cs-footer-711 .cs-li {
-    list-style: none;
-    margin: 0;
-    display: block;
-  }
-  #cs-footer-711 .cs-header {
-    font-size: 1rem;
-    line-height: 1.2em;
-    font-weight: 700;
-    margin: 0 0 1.5rem 0;
-    color: var(--headerColor);
-    display: block;
-  }
-  #cs-footer-711 .cs-link {
-    /* 14px - 16px */
-    font-size: clamp(0.875rem, 1.5vw, 1rem);
-    line-height: 1.5em;
-    text-decoration: none;
-    margin: 0;
-    color: var(--bodyTextColor);
-    display: flex;
     justify-content: flex-start;
     align-items: flex-start;
-    position: relative;
-  }
-  #cs-footer-711 .cs-link:hover:before {
-    width: 100%;
-  }
-  #cs-footer-711 .cs-link:before {
-    /* on hover underline */
-    content: "";
-    width: 0%;
-    height: 1px;
-    background: currentColor;
-    opacity: 1;
-    position: absolute;
-    display: block;
-    bottom: 0;
-    left: 0;
-    transition: width 0.3s;
-  }
-  #cs-footer-711 .cs-block {
-    display: block;
-  }
-  #cs-footer-711 .cs-icon {
-    width: 1.5rem;
-    height: auto;
-    margin: -0.0625rem 0.75rem 0 0;
-  }
-  #cs-footer-711 .cs-middle {
-    width: 100%;
-    /* changes at tablet */
-    max-width: 28.125rem;
-    /* 60px - 100px */
-    margin: clamp(3.75rem, 8vw, 6.25rem) 0 0 0;
-    /* 24px - 40px */
-    padding-bottom: clamp(1.25rem, 5vw, 2.5rem);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 1.5rem;
-  }
-  #cs-footer-711 .cs-nav {
-    margin: 0;
-    padding: 0;
-    display: flex;
-    justify-content: center;
-    align-items: center;
     flex-wrap: wrap;
-    column-gap: 2.5rem;
-    row-gap: 0.5rem;
+    column-gap: 3rem;
+    row-gap: 2.5rem;
   }
-  #cs-footer-711 .cs-nav-li {
-    list-style: none;
-  }
-  #cs-footer-711 .cs-nav-link {
-    /* 14px - 16px */
-    font-size: clamp(0.875rem, 1.5vw, 1rem);
-    line-height: 1.5em;
-    text-decoration: none;
-    margin: 0;
-    color: var(--bodyTextColor);
+  #cs-footer-1339 .cs-logo-group {
+    /* takes up all the space, lets the other ul's wrap below it */
+    width: 100%;
     position: relative;
   }
-  #cs-footer-711 .cs-nav-link:hover:before {
-    width: 100%;
+  #cs-footer-1339 .cs-title {
+    margin: 0 0 2rem 0;
+    max-width: 23ch;
+    color: var(--bodyTextColorWhite);
   }
-  #cs-footer-711 .cs-nav-link:before {
-    /* on hover underline */
-    content: "";
-    width: 0%;
-    height: 1px;
-    background: currentColor;
-    opacity: 1;
-    position: absolute;
-    display: block;
-    bottom: 0;
-    left: 0;
-    transition: width 0.3s;
-  }
-  #cs-footer-711 .cs-social {
-    margin: 0;
-    padding: 0;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+  #cs-footer-1339 .cs-social {
+    display: inline-flex;
+    justify-content: flex-start;
     gap: 0.5rem;
   }
-  #cs-footer-711 .cs-social-li {
-    list-style: none;
-  }
-  #cs-footer-711 .cs-social-link {
+  #cs-footer-1339 .cs-social-link {
     width: 2rem;
     height: 2rem;
-    background-color: transparent;
-    border: 1px solid var(--bodyTextColor);
+    background-color: #484848;
     border-radius: 50%;
     display: flex;
     justify-content: center;
     align-items: center;
-    transition: background-color 0.3s;
+    position: relative;
+    z-index: 1;
+    transition: transform 0.3s, background-color 0.3s;
   }
-  #cs-footer-711 .cs-social-link:hover {
-    background-color: var(--bodyTextColor);
+  #cs-footer-1339 .cs-social-link:hover {
+    background-color: var(--primaryLight);
+    transform: translateY(-0.1875rem);
   }
-  #cs-footer-711 .cs-social-link:hover .cs-social-icon {
-    filter: grayscale(1) brightness(2000%);
+  #cs-footer-1339 .cs-social-link:hover .cs-social-img {
+    filter: grayscale(1) brightness(100%);
   }
-  #cs-footer-711 .cs-social-icon {
-    width: 0.75rem;
-    height: auto;
+  #cs-footer-1339 .cs-social-img {
+    height: 0.75rem;
+    filter: grayscale(1) brightness(630%);
+    width: auto;
     display: block;
   }
-  #cs-footer-711 .cs-hover {
-    display: none;
+  #cs-footer-1339 .cs-header {
+    font-size: 1.25rem;
+    line-height: 1.5em;
+    font-weight: 700;
+    margin: 0 0 1.5rem 0;
+    color: #fff;
+    display: block;
+    position: relative;
   }
-  #cs-footer-711 .cs-bottom {
-    width: 100%;
+  #cs-footer-1339 .cs-ul {
     margin: 0;
-    /* 24px - 40px, matches the cs-middle padding bottom */
-    padding: clamp(1.25rem, 5vw, 2.5rem) 0 0 0;
-    border-top: 1px solid rgba(186, 186, 186, 0.2);
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  #cs-footer-1339 .cs-li {
+    list-style: none;
+  }
+  #cs-footer-1339 .cs-link {
+    /* 14px - 16px */
+    font-size: clamp(0.875rem, 1.5vw, 1rem);
+    text-decoration: none;
+    line-height: 1.5em;
+    text-align: left;
+    color: var(--bodyTextColorWhite);
+    display: inline-flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+    transition: color 0.3s;
+  }
+  #cs-footer-1339 .cs-link:hover {
+    color: var(--primaryLight);
+  }
+  #cs-footer-1339 .cs-icon {
+    width: 1.25rem;
+    height: auto;
+    margin-right: 0.125rem;
+    display: block;
+  }
+  #cs-footer-1339 .cs-bottom {
+    text-align: center;
+    width: 100%;
+    max-width: 80rem;
+    /* 48px - 64px */
+    margin: clamp(1.75rem, 7vw, 4rem) auto 0;
+    /* 28px - 40px */
+    padding-top: clamp(1.75rem, 3vw, 2.5rem);
+    border-top: 1px solid #484848;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+  }
+  #cs-footer-1339 .cs-credit,
+  #cs-footer-1339 .cs-bottom-link,
+  #cs-footer-1339 .cs-credit-link {
+    /* 14px - 16px */
+    font-size: clamp(0.875rem, 1.5vw, 1rem);
+    line-height: 1.5em;
+    text-decoration: none;
+    width: auto;
+    margin: 0;
+    color: #bababa;
+    display: inline-block;
+    position: relative;
+    transition: color 0.3s;
+  }
+  #cs-footer-1339 .cs-credit {
+    width: 100%;
+  }
+  #cs-footer-1339 .cs-credit-link {
+    /* 14px - 16px */
+    font-size: clamp(0.875rem, 1.5vw, 1rem);
+    line-height: 1.5em;
+    text-decoration: none;
+    width: auto;
+    margin: 0;
+    color: #bababa;
+    display: inline-block;
+    position: relative;
+  }
+  #cs-footer-1339 .cs-credit-link:hover {
+    color: var(--primary);
+  }
+  #cs-footer-1339 .cs-bottom-links {
+    width: 100%;
     display: flex;
     justify-content: center;
     align-items: center;
   }
-  #cs-footer-711 .cs-copyright {
-    /* 14px - 16px */
-    font-size: clamp(0.875rem, 1.5vw, 1rem);
-    line-height: 1.5em;
-    text-align: center;
-    width: 70%;
-    margin: 0;
-    color: var(--bodyTextColor);
+  #cs-footer-1339 .cs-bottom-link {
+    display: flex;
+    align-items: center;
+  }
+  #cs-footer-1339 .cs-bottom-link:hover {
+    color: var(--primary);
+  }
+  #cs-footer-1339 .cs-bottom-link:last-of-type:before {
+    /* seperator */
+    content: "";
+    width: 1px;
+    height: 0.875rem;
+    margin: 0 0.75rem;
+    background: currentColor;
+    opacity: 1;
     display: block;
-  }
-  #cs-footer-711 .cs-copyright-link {
-    font-size: inherit;
-    line-height: inherit;
-    text-decoration: none;
-    margin: 0;
-    color: inherit;
-    display: inline-block;
-  }
-  #cs-footer-711 .cs-copyright-link:hover {
-    text-decoration: underline;
-  }
-}
-/* inbetween - 600px */
-@media only screen and (min-width: 37.5rem) {
-  #cs-footer-711 .cs-top {
-    justify-content: flex-end;
-  }
-  #cs-footer-711 .cs-ul {
-    width: auto;
-  }
-  #cs-footer-711 .cs-contact-ul {
-    width: 15rem;
   }
 }
 /* Tablet - 768px */
 @media only screen and (min-width: 48rem) {
-  #cs-footer-711 .cs-top {
+  #cs-footer-1339 .cs-container {
+    max-width: 80rem;
+    /* 48px - 120px */
+    column-gap: clamp(3rem, 8vw, 7.5rem);
     flex-wrap: nowrap;
   }
-  #cs-footer-711 .cs-logo-wrapper {
-    width: auto;
+  #cs-footer-1339 .cs-logo-group {
+    width: 45%;
+    max-width: 38.875rem;
+    /* pushes the lists away from it and to the right */
     margin-right: auto;
   }
-  #cs-footer-711 .cs-middle {
-    max-width: 100%;
-  }
-}
-/* Small Desktop 1024px */
-@media only screen and (min-width: 64rem) {
-  #cs-footer-711 .cs-middle {
-    flex-direction: row;
-    align-items: center;
+  #cs-footer-1339 .cs-bottom {
     justify-content: space-between;
+    flex-wrap: nowrap;
+  }
+  #cs-footer-1339 .cs-credit {
+    text-align: left;
+  }
+  #cs-footer-1339 .cs-bottom-links {
+    justify-content: flex-end;
   }
 }

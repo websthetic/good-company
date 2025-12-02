@@ -428,8 +428,8 @@ eleventyNavigation:
     </div>
     <!-- Right Content Section-->
     <div class="cs-content">
-      <span class="cs-topper">Andrew Nicholson</span>
-      <h2 class="cs-title">Founder</h2>
+      <span class="cs-topper">Founder</span>
+      <h2 class="cs-title">Andrew Nicholson</h2>
 
       <p class="cs-text">
         Born in Mississauga, ON, Andrew Nicholson is a professional basketball
@@ -453,13 +453,6 @@ eleventyNavigation:
         story of hard work and dedication. Beyond the court, Andrew continues to
         build a diverse portfolio of businesses within North America and Asia.
       </p>
-
-      <a
-        class="cs-button-solid"
-        aria-label="learn more about our programs"
-        href=""
-        >Learn More</a
-      >
     </div>
   </div>
 </section>
@@ -695,5 +688,47 @@ eleventyNavigation:
     }
   });
 </script>
+
+<!-- ============================================ -->
+<!--                     CTA                      -->
+<!-- ============================================ -->
+
+<section id="cta-51">
+  <div class="cs-container">
+    <div class="cs-content">
+      <!-- <span class="cs-topper">Contact Us</span> -->
+      <h2 class="cs-title">Basketball School Clinics</h2>
+      <p class="cs-text">
+        School basketball clinics can be a great way to introduce students
+        to the sport and help them improve their skills.
+      </p>
+      <a href="" class="cs-button-solid">Contact Us</a>
+    </div>
+  </div>
+  <!-- Background Image-->
+  <picture class="cs-picture">
+    <source
+      media="(max-width: 600px)"
+      srcset="
+        https://websthetic.tor1.cdn.digitaloceanspaces.com/44hoops/44hoops-gym.jpg
+      "
+    />
+    <source
+      media="(min-width: 601px)"
+      srcset="
+        https://websthetic.tor1.cdn.digitaloceanspaces.com/44hoops/44hoops-gym.jpg
+      "
+    />
+    <img
+      loading="lazy"
+      decoding="async"
+      src="https://websthetic.tor1.cdn.digitaloceanspaces.com/44hoops/44hoops-gym.jpg"
+      alt="cabinets"
+      width="1920"
+      height="1280"
+      aria-hidden="true"
+    />
+  </picture>
+</section>
 
 {% endblock %}
