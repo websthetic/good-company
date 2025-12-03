@@ -7,7 +7,7 @@
 @media only screen and (min-width: 0rem) {
   #hero-855 {
     /* Accounting for fixed navigation */
-    padding: clamp(7.25rem, 16.82vw, 10.25rem) 1rem clamp(3.75rem, 7.82vw, 6.25rem);
+    padding: clamp(9rem, 16.82vw, 10.25rem) 1rem clamp(3.75rem, 7.82vw, 6.25rem);
     background-color: #fff;
     overflow: hidden;
     position: relative;
