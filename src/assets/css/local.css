@@ -807,7 +807,7 @@
   #why-choose-1825 {
     padding: var(--sectionPadding);
     position: relative;
-    background-color: #222222;
+    background-color: #000;
     overflow: hidden;
     z-index: 1;
   }
