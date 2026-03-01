@@ -1,6 +1,6 @@
 module.exports = {
-    "name": "Adhaus Signs",
-    "email": "info@adhaussigns.ca",
+    "name": "44hoops",
+    "email": "hello@44hoops.com",
     "phoneForTel": "+1 647-297-8009",
     "phoneFormatted": "(647) 297-8009",
     "address": {
