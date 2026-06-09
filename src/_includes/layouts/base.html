@@ -39,13 +39,18 @@
 
         <!-- Sitewide Stylesheets and Scripts -->
         <link rel="stylesheet" href="/assets/css/root.css">
-        <link rel="stylesheet" href="/assets/css/dark.css">
-        <script defer src="/assets/js/dark.js"></script>
-        <script defer src="/assets/js/nav.js"></script>
+        <!-- <script defer src="/assets/js/nav.js"></script> -->
 
-        {% block head %}{% endblock %}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Imbue:ital,opsz,wght@0,10..100,300;0,10..100,400;0,10..100,700;0,10..100,900;1,10..100,300;1,10..100,400;1,10..100,700&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 
-        <title>{{ title }}</title>
+        {% block head %}
+        {% endblock %}
+        <title>Good Company · Toronto</title>
+
+        <!-- <title>{{ title }}</title> -->
     </head>
     <body>
         <!--Screen reader skip main nav-->

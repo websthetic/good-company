@@ -1,0 +1,112 @@
+---
+title: "You're In · Good Company"
+description: "You've reserved your founding seat at Good Company."
+preloadImg: ""
+permalink: "/thank-you/"
+eleventyNavigation:
+  key: Thank You
+  order: 902
+  hideOnDesktop: true
+  hideOnMobile: true
+---
+
+{% extends "layouts/base.html" %}
+
+{% block head %}
+<style>
+  #nav, footer { opacity: 1; }
+  body { background-image: none; }
+
+  main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 0;
+    flex: 1;
+    padding: clamp(3rem, 6vw, 5rem) clamp(1.5rem, 6vw, 4rem);
+  }
+
+  .ty {
+    max-width: 560px;
+    width: 100%;
+    text-align: center;
+  }
+
+  .ty-eyebrow {
+    font-family: 'Imbue', serif;
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: #ffc43b;
+    margin-bottom: 1.6rem;
+    display: block;
+  }
+
+  .ty-rule {
+    width: 24px;
+    height: 0.5px;
+    background: rgba(255, 196, 59, 0.3);
+    margin: 0 auto 1.6rem;
+  }
+
+  .ty-title {
+    font-family: 'Imbue', serif;
+    font-weight: 700;
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    line-height: 1.1;
+    color: #ffc43b;
+    letter-spacing: 0.01em;
+    margin-bottom: 1.4rem;
+  }
+
+  .ty-body {
+    font-family: 'Imbue', serif;
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 1.85;
+    color: rgba(232, 226, 216, 0.78);
+    margin-bottom: 0.9rem;
+  }
+
+  .ty-note {
+    font-family: 'Imbue', serif;
+    font-style: italic;
+    font-size: 1rem;
+    color: rgba(232, 226, 216, 0.5);
+    margin-bottom: 2.8rem;
+    display: block;
+  }
+
+  .ty-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'Imbue', serif;
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: rgba(232, 226, 216, 0.45);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  .ty-back:hover { color: rgba(232, 226, 216, 0.9); }
+</style>
+{% endblock %}
+
+{% block body %}
+
+<div class="ty">
+  <span class="ty-eyebrow">Good Company · Toronto</span>
+  <div class="ty-rule"></div>
+  <h1 class="ty-title">Your seat<br>is reserved.</h1>
+  <p class="ty-body">
+    You're among the first fifty. We'll be in touch before the first dinner with everything you need to know.
+  </p>
+  <span class="ty-note">Expect a letter soon.</span>
+  <a class="ty-back" href="/">&larr; Back to Good Company</a>
+</div>
+
+{% endblock %}

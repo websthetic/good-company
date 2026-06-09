@@ -1,0 +1,163 @@
+---
+title: "Terms of Service · Good Company"
+description: "The terms that govern your membership and use of Good Company."
+preloadImg: ""
+permalink: "/terms/"
+eleventyNavigation:
+  key: Terms
+  order: 901
+  hideOnDesktop: true
+  hideOnMobile: true
+---
+
+{% extends "layouts/base.html" %}
+
+{% block head %}
+<style>
+  #nav, footer { opacity: 1; }
+  body { background-image: none; }
+
+  main {
+    display: block;
+    padding: clamp(3rem, 6vw, 5rem) clamp(1.5rem, 6vw, 4rem);
+  }
+
+  .legal {
+    max-width: 660px;
+    margin: 0 auto;
+  }
+
+  .legal-eyebrow {
+    font-family: 'Imbue', serif;
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: #ffc43b;
+    margin-bottom: 1.6rem;
+    display: block;
+  }
+
+  .legal-title {
+    font-family: 'Imbue', serif;
+    font-weight: 700;
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.1;
+    color: #e8e2d8;
+    letter-spacing: 0.01em;
+    margin-bottom: 0.6rem;
+  }
+
+  .legal-date {
+    font-family: 'Imbue', serif;
+    font-style: italic;
+    font-size: 1rem;
+    color: rgba(255, 196, 59, 0.85);
+    margin-bottom: 3rem;
+    display: block;
+  }
+
+  .legal-rule {
+    width: 32px;
+    height: 0.5px;
+    background: rgba(232, 226, 216, 0.15);
+    margin-bottom: 3rem;
+  }
+
+  .legal h2 {
+    font-family: 'Imbue', serif;
+    font-weight: 400;
+    font-size: clamp(1.2rem, 2vw, 1.5rem);
+    color: rgba(232, 226, 216, 0.92);
+    letter-spacing: 0.02em;
+    margin: 2.4rem 0 0.7rem;
+  }
+
+  .legal p,
+  .legal li {
+    font-family: 'Imbue', serif;
+    font-weight: 300;
+    font-size: 1rem;
+    line-height: 1.85;
+    color: rgba(232, 226, 216, 0.78);
+    margin-bottom: 1rem;
+  }
+
+  .legal ul {
+    padding-left: 1.2rem;
+    margin-bottom: 1rem;
+  }
+
+  .legal li { margin-bottom: 0.4rem; }
+
+  .legal a {
+    color: #ffc43b;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .legal-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'Imbue', serif;
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: rgba(232, 226, 216, 0.55);
+    text-decoration: none;
+    margin-bottom: 3rem;
+    transition: color 0.2s;
+  }
+
+  .legal-back:hover { color: rgba(232, 226, 216, 0.9); }
+</style>
+{% endblock %}
+
+{% block body %}
+
+<div class="legal">
+
+  <a class="legal-back" href="/">&larr; Good Company</a>
+
+  <span class="legal-eyebrow">Legal</span>
+  <h1 class="legal-title">Terms of Service</h1>
+  <span class="legal-date">Last updated: June 2026</span>
+  <div class="legal-rule"></div>
+
+  <p>These terms govern your participation in Good Company and your use of this website. By submitting your email address and joining the founding member list, you agree to them.</p>
+
+  <h2>What Good Company Is</h2>
+  <p>Good Company is a curated dining experience based in Toronto, Ontario. We bring together small groups of people, typically six, for a single shared dinner at a restaurant of our choosing. Founding members are the first cohort invited to participate before the program opens to the public.</p>
+
+  <h2>Founding Membership</h2>
+  <p>Joining the founding member list is free and places you among the first to be invited to Good Company dinners. It does not constitute a reservation, a paid subscription, or a guarantee of a specific dining date or experience. Invitations to individual dinners will be extended separately, and dinner costs (food, drink, and any service fees) are the responsibility of the participant.</p>
+  <p>We reserve the right to decline or defer any founding member application at our discretion, without obligation to provide a reason.</p>
+
+  <h2>Your Responsibilities</h2>
+  <p>By joining the founding member list, you confirm that:</p>
+  <ul>
+    <li>You are 19 years of age or older (the legal age to consume alcohol in Ontario)</li>
+    <li>The email address you provide is your own</li>
+    <li>You will not misuse or attempt to manipulate the reservation or invitation process</li>
+  </ul>
+
+  <h2>This Website</h2>
+  <p>This website is provided for informational purposes. We make no representations about its continuous availability and reserve the right to modify or discontinue it at any time without notice. Links to third-party websites are provided for convenience only; we are not responsible for their content.</p>
+
+  <h2>Limitation of Liability</h2>
+  <p>Good Company is not liable for any indirect, incidental, or consequential damages arising from your use of this website or participation in any dinner event. Our liability in any circumstance is limited to the direct costs, if any, you have paid to Good Company.</p>
+
+  <h2>Changes to These Terms</h2>
+  <p>We may update these terms as Good Company evolves. Material changes will be reflected by an updated date at the top of this page. Continued participation constitutes acceptance of any changes.</p>
+
+  <h2>Governing Law</h2>
+  <p>These terms are governed by the laws of the Province of Ontario and the federal laws of Canada applicable therein. Any disputes will be resolved in the courts of Ontario.</p>
+
+  <h2>Contact</h2>
+  <p>Questions? Reach us at <a href="mailto:hello@goodcompanyclub.io">hello@goodcompanyclub.io</a>.</p>
+
+</div>
+
+{% endblock %}

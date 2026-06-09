@@ -1,0 +1,170 @@
+---
+title: "Privacy Policy · Good Company"
+description: "How Good Company collects, uses, and protects your information."
+preloadImg: ""
+permalink: "/privacy-policy/"
+eleventyNavigation:
+  key: Privacy Policy
+  order: 900
+  hideOnDesktop: true
+  hideOnMobile: true
+---
+
+{% extends "layouts/base.html" %}
+
+{% block head %}
+<style>
+  #nav, footer { opacity: 1; }
+  body { background-image: none; }
+
+  main {
+    display: block;
+    padding: clamp(3rem, 6vw, 5rem) clamp(1.5rem, 6vw, 4rem);
+  }
+
+  .legal {
+    max-width: 660px;
+    margin: 0 auto;
+  }
+
+  .legal-eyebrow {
+    font-family: 'Imbue', serif;
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: #ffc43b;
+    margin-bottom: 1.6rem;
+    display: block;
+  }
+
+  .legal-title {
+    font-family: 'Imbue', serif;
+    font-weight: 700;
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.1;
+    color: #e8e2d8;
+    letter-spacing: 0.01em;
+    margin-bottom: 0.6rem;
+  }
+
+  .legal-date {
+    font-family: 'Imbue', serif;
+    font-style: italic;
+    font-size: 1rem;
+    color: rgba(255, 196, 59, 0.85);
+    margin-bottom: 3rem;
+    display: block;
+  }
+
+  .legal-rule {
+    width: 32px;
+    height: 0.5px;
+    background: rgba(232, 226, 216, 0.15);
+    margin-bottom: 3rem;
+  }
+
+  .legal h2 {
+    font-family: 'Imbue', serif;
+    font-weight: 400;
+    font-size: clamp(1.2rem, 2vw, 1.5rem);
+    color: rgba(232, 226, 216, 0.92);
+    letter-spacing: 0.02em;
+    margin: 2.4rem 0 0.7rem;
+  }
+
+  .legal p,
+  .legal li {
+    font-family: 'Imbue', serif;
+    font-weight: 300;
+    font-size: 1rem;
+    line-height: 1.85;
+    color: rgba(232, 226, 216, 0.78);
+    margin-bottom: 1rem;
+  }
+
+  .legal ul {
+    padding-left: 1.2rem;
+    margin-bottom: 1rem;
+  }
+
+  .legal li { margin-bottom: 0.4rem; }
+
+  .legal a {
+    color: #ffc43b;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .legal-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'Imbue', serif;
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: rgba(232, 226, 216, 0.55);
+    text-decoration: none;
+    margin-bottom: 3rem;
+    transition: color 0.2s;
+  }
+
+  .legal-back:hover { color: rgba(232, 226, 216, 0.9); }
+</style>
+{% endblock %}
+
+{% block body %}
+
+<div class="legal">
+
+  <a class="legal-back" href="/">&larr; Good Company</a>
+
+  <span class="legal-eyebrow">Legal</span>
+  <h1 class="legal-title">Privacy Policy</h1>
+  <span class="legal-date">Last updated: June 2026</span>
+  <div class="legal-rule"></div>
+
+  <p>Good Company ("we," "us," or "our") is committed to protecting your personal information. This policy explains what we collect, how we use it, and your rights, in plain language.</p>
+
+  <h2>What We Collect</h2>
+  <p>When you submit your email address through our founding member form, we collect:</p>
+  <ul>
+    <li>Your email address</li>
+  </ul>
+  <p>We do not collect your name, payment information, or any other personal data at this stage. We do not use cookies, tracking pixels, or analytics tools that identify you individually.</p>
+
+  <h2>How We Use It</h2>
+  <p>Your email address is used solely to:</p>
+  <ul>
+    <li>Confirm your place on the founding member list</li>
+    <li>Send you information about upcoming Good Company dinners in Toronto</li>
+    <li>Communicate changes to the program</li>
+  </ul>
+  <p>We will never sell, rent, or share your email address with third parties for marketing purposes.</p>
+
+  <h2>How We Store It</h2>
+  <p>Form submissions are handled through Netlify Forms and stored securely on Netlify's infrastructure. Netlify is SOC 2 Type II certified. You can read their privacy policy at <a href="https://www.netlify.com/privacy/" target="_blank" rel="noopener">netlify.com/privacy</a>.</p>
+
+  <h2>Your Rights</h2>
+  <p>Under Canada's Personal Information Protection and Electronic Documents Act (PIPEDA) and applicable Ontario privacy law, you have the right to:</p>
+  <ul>
+    <li>Know what personal information we hold about you</li>
+    <li>Request correction of inaccurate information</li>
+    <li>Withdraw your consent and request deletion of your data at any time</li>
+  </ul>
+  <p>To exercise any of these rights, email us and we will respond within 30 days.</p>
+
+  <h2>Withdrawing Consent</h2>
+  <p>You can unsubscribe from our emails at any time by clicking the unsubscribe link in any message we send, or by contacting us directly. We will remove your information from our list promptly.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy or your data? Reach us at <a href="mailto:hello@goodcompanyclub.io">hello@goodcompanyclub.io</a>.</p>
+
+  <h2>Changes to This Policy</h2>
+  <p>If we make material changes to this policy, we will update the date at the top of this page. We encourage you to review it periodically.</p>
+
+</div>
+
+{% endblock %}
