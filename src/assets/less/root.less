@@ -90,6 +90,70 @@ body {
   min-height: 100dvh;
 }
 
+// ── Type scale ────────────────────────────────────────────────────────────────
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: @font-serif;
+  line-height: 1.1;
+  color: @light-text;
+}
+
+h1 {
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  font-weight: 700;
+}
+
+h2 {
+  font-size: clamp(1.8rem, 3.5vw, 3rem);
+  font-weight: 700;
+}
+
+h3 {
+  font-size: clamp(1.3rem, 2.5vw, 2rem);
+  font-weight: 400;
+}
+
+h4 {
+  font-size: clamp(1.1rem, 2vw, 1.5rem);
+  font-weight: 400;
+}
+
+h5 {
+  font-size: clamp(0.95rem, 1.5vw, 1.15rem);
+  font-weight: 400;
+}
+
+h6 {
+  font-size: 0.9rem;
+  font-weight: 400;
+}
+
+p {
+  font-family: @font-sans;
+  font-size: 1rem;
+  font-weight: 300;
+  line-height: 1.8;
+  color: @light-text;
+}
+
+small {
+  font-family: @font-sans;
+  font-size: 0.85rem;
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+a {
+  color: @sand;
+  text-decoration: none;
+  transition: color 0.2s;
+
+  &:hover { color: @light-text; }
+}
+
+strong { font-weight: 700; }
+em     { font-style: italic; }
+
 // ── Nav ───────────────────────────────────────────────────────────────────────
 
 #nav {

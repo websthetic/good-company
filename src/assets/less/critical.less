@@ -1,51 +1,26 @@
-/* STYLES FOR ABOVE THE FOLD — INDEX HERO */
+/* INDEX HERO — only loaded on index.html */
 
-// ── Variables (shared with root.less) ─────────────────────────────────────────
+// ── Variables ─────────────────────────────────────────────────────────────────
 
-@sand:         #ffc43b;
-@rule:         rgba(255, 196, 59, 0.18);
-@seal:         #8a1a1a;
+@sand:        #ffc43b;
+@sand-20:     rgba(255, 196, 59, 0.2);
+@sand-28:     rgba(255, 196, 59, 0.28);
+@sand-65:     rgba(255, 196, 59, 0.65);
+@rule:        rgba(255, 196, 59, 0.18);
+@seal:        #8a1a1a;
 
-@sand-20:      rgba(255, 196, 59, 0.2);
-@sand-28:      rgba(255, 196, 59, 0.28);
-@sand-35:      rgba(255, 196, 59, 0.35);
-@sand-65:      rgba(255, 196, 59, 0.65);
-@ink-14:       rgba(255, 196, 59, 0.14);
-@ink:          #1c1712;
+@dark-bg:     #0e0c0a;
+@dark-card:   #1a1714;
+@light-text:  #e8e2d8;
+@light-08:    rgba(232, 226, 216, 0.08);
+@light-10:    rgba(232, 226, 216, 0.1);
+@light-42:    rgba(232, 226, 216, 0.42);
+@light-56:    rgba(232, 226, 216, 0.56);
+@ink:         #1c1712;
 
-@dark-bg:      #0e0c0a;
-@light-text:   #e8e2d8;
-@dark-card:    #1a1714;
-@card-border:  rgba(255, 196, 59, 0.2);
-@light-08:     rgba(232, 226, 216, 0.12);
-@light-10:     rgba(232, 226, 216, 0.1);
-@light-42:     rgba(232, 226, 216, 0.7);
-@light-56:     rgba(232, 226, 216, 0.88);
+@mobile:      ~"(max-width: 720px)";
 
-@font-serif:   'Imbue', serif;
-@font-sans:    'Imbue', serif;
-
-@mobile:       ~"(max-width: 720px)";
-
-// ── Mixins ────────────────────────────────────────────────────────────────────
-
-.serif(@weight: 400) {
-  font-family: @font-serif;
-  font-weight: @weight;
-}
-
-.sans(@weight: 300) {
-  font-family: @font-sans;
-  font-weight: @weight;
-}
-
-.eyebrow-text() {
-  font-size: 13px;
-  font-weight: 400;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: @light-text;
-}
+// ── Card shadow ───────────────────────────────────────────────────────────────
 
 .card-shadow() {
   box-shadow:
@@ -55,10 +30,7 @@
     0 0 120px rgba(255, 196, 59, 0.1);
 }
 
-// ── Full-page background (index only) ────────────────────────────────────────
-
-
-// ── Main layout (hero wrapper) ────────────────────────────────────────────────
+// ── Main layout ───────────────────────────────────────────────────────────────
 
 main {
   flex: 1;
@@ -66,7 +38,6 @@ main {
   grid-template-columns: 1fr 1fr;
   min-height: 0;
   position: relative;
-
 }
 
 // ── Left panel ────────────────────────────────────────────────────────────────
@@ -93,16 +64,18 @@ main {
     background: linear-gradient(to bottom, transparent, @rule 28%, @rule 72%, transparent);
   }
 
-  .left-inner {
-    width: 100%;
-  }
+  .left-inner { width: 100%; }
 
+  // Label above headline
   .eyebrow {
-    .eyebrow-text();
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: rgba(232, 226, 216, 0.6);
     margin-bottom: 2.2rem;
     display: flex;
     align-items: center;
-    justify-content: flex-start;
     gap: 12px;
     opacity: 0;
 
@@ -113,29 +86,24 @@ main {
       height: 0.5px;
       background: @light-text;
       opacity: 0.5;
+      flex-shrink: 0;
     }
   }
 
+  // h1 — overrides type scale: fluid size, yellow, tighter line-height
   .left-headline {
-    .serif();
     font-size: clamp(2.2rem, 4.2vw, 5rem);
+    font-weight: 700;
     line-height: 1.08;
-    color: #ffc43b;
+    color: @sand;
     letter-spacing: 0.01em;
     margin-bottom: 2rem;
 
-    .line {
-      display: block;
-      overflow: hidden;
-    }
-
-    .line-inner {
-      display: block;
-      transform: translateY(105%);
-      opacity: 0;
-    }
+    .line       { display: block; overflow: hidden; }
+    .line-inner { display: block; transform: translateY(105%); opacity: 0; }
   }
 
+  // Pill badge
   .left-badge {
     display: inline-flex;
     align-items: center;
@@ -156,10 +124,12 @@ main {
       height: 4px;
       border-radius: 50%;
       background: @seal;
+      flex-shrink: 0;
       animation: breathe 2.8s ease-in-out infinite;
     }
   }
 
+  // Body copy block
   .left-founding {
     opacity: 0;
 
@@ -167,25 +137,27 @@ main {
       width: 20px;
       height: 0.5px;
       background: @sand-28;
-      margin: 0 0 1.1rem 0;
+      margin: 0 0 1.1rem;
     }
 
+    // p — overrides: slightly larger, muted color
     .founding-body {
-      .serif();
       font-size: clamp(1rem, 1.5vw, 1.15rem);
       line-height: 1.85;
       color: @light-56;
+      margin-bottom: 0;
     }
 
+    // p — italic accent quote
     .founding-final {
-      .serif();
       font-style: italic;
       font-size: clamp(1rem, 1.5vw, 1.15rem);
       color: @light-text;
+      line-height: 1.6;
       margin-top: 1rem;
       padding-top: 1rem;
-      border-top: 0.5px solid @ink-14;
-      line-height: 1.6;
+      border-top: 0.5px solid rgba(255, 196, 59, 0.14);
+      margin-bottom: 0;
     }
   }
 }
@@ -220,9 +192,10 @@ main {
   align-items: center;
   text-align: center;
 
+  // Tiny wordmark label — below p scale
   .card-wordmark {
-    .serif();
     font-size: 12px;
+    font-weight: 400;
     letter-spacing: 0.3em;
     text-transform: uppercase;
     color: @light-42;
@@ -236,20 +209,21 @@ main {
     margin-bottom: 1.3rem;
   }
 
+  // h2 — overrides: tighter fluid range for card context
   .card-headline {
-    .serif();
     font-size: clamp(1.8rem, 2.6vw, 2.3rem);
+    font-weight: 700;
     line-height: 1.1;
     color: @light-text;
     margin-bottom: 0.5rem;
   }
 
+  // p — italic subtitle
   .card-sub {
-    .serif();
     font-style: italic;
     font-size: clamp(0.83rem, 1.15vw, 0.95rem);
-    color: @light-text;
     line-height: 1.75;
+    color: @light-text;
     margin-bottom: 1.3rem;
   }
 
@@ -260,12 +234,13 @@ main {
     border-bottom: 0.5px solid @light-08;
     margin-bottom: 1.2rem;
 
+    // p — italic gold accent
     .card-evocative-text {
-      .serif();
       font-style: italic;
       font-size: clamp(0.98rem, 1.4vw, 1.1rem);
-      color: #ffc43b;
+      color: @sand;
       line-height: 1.75;
+      margin-bottom: 0;
     }
   }
 
@@ -307,20 +282,19 @@ main {
     border-radius: 2px;
     border: 0.5px solid rgba(255, 196, 59, 0.2);
     background: rgba(255, 255, 255, 0.05);
-    .sans();
-    font-size: 12px;
+    font-family: inherit;
+    font-size: 0.85rem;
+    font-weight: 300;
     color: @light-text;
     outline: none;
     -webkit-appearance: none;
     transition: border-color 0.22s, background 0.22s;
 
     &::placeholder { color: rgba(255, 196, 59, 0.35); }
-
     &:focus {
       border-color: rgba(255, 196, 59, 0.42);
       background: rgba(255, 255, 255, 0.09);
     }
-
     &.err {
       border-color: rgba(138, 26, 26, 0.4);
       animation: shake 0.32s ease;
@@ -333,8 +307,9 @@ main {
     border-radius: 2px;
     background: @light-text;
     border: none;
-    .sans(400);
+    font-family: inherit;
     font-size: 11px;
+    font-weight: 400;
     letter-spacing: 0.2em;
     text-transform: uppercase;
     color: @ink;
@@ -353,12 +328,13 @@ main {
     }
   }
 
+  // p — small italic note below form
   .card-note {
-    .serif();
     font-style: italic;
     font-size: 12px;
     color: rgba(255, 196, 59, 0.75);
     transition: color 0.4s, opacity 0.4s;
+    margin-bottom: 0;
   }
 }
 
@@ -387,7 +363,6 @@ main {
     .left-headline {
       font-size: clamp(2.1rem, 9vw, 3rem);
       line-height: 1.1;
-      text-align: center;
     }
 
     .left-badge {
@@ -409,7 +384,6 @@ main {
 
     .letter-card {
       max-width: 100%;
-
       .card-headline { font-size: clamp(1.9rem, 8vw, 2.3rem); }
     }
   }
